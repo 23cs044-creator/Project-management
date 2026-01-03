@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>My Project Manager — Projects</title>
+  <meta name="viewport"content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet"href="style.css"/>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <h2 class="logo">My Project Manager</h2>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="container">
+    <h1>Projects</h1>
+    <p>Here you can view and manage your projects.Each project can contain multiple tasks.</p>
+    <div class="card-grid">
+      <div class="card">
+        <h3> Website Redesign</h3>
+        <p>Update the company website with a modern layout and improved user experience.</p>
+        <a href="project-details.html" class=""></a>
+      </div>
+      <div class="card">
+        <h3> Mobile App Development</h3>
+        <p>Develop a cross-platform mobile app for managing customer orders.</p>
+        <a href="project-details.html" class=""></a>
+      </div>
+      <div class="card">
+        <h3> Marketing Campaign</h3>
+        <p>Plan and execute a digital marketing campaign for product launch.</p>
+        <a href="project-details.html" class=""></a>
+      </div>
+      <div class="card">
+        <h3> E-commerce Platform</h3>
+        <p>Build a scalable online store with secure payment integration.</p>
+        <a href="project-details.html" class=""></a>
+      </div>
+      <div class="card">
+        <h3> Data Analytics Dashboard</h3>
+        <p>Create a dashboard to visualize sales and customer insights.</p>
+        <a href="project-details.html" class=""></a>
+      </div>
+      <div class="card">
+        <h3> HR Management System</h3>
+        <p>Develop a tool to manage employee records, payroll, and attendance.</p>
+        <a href="project-details.html" class=""></a>
+      </div>
+      <div class="card">
+        <h3> Customer Support Portal</h3>
+        <p>Implement a ticketing system for handling customer queries efficiently.</p>
+        <a href="project-details.html" class=""></a>
+      </div>
+      <div class="card">
+        <h3>Inventory Tracking</h3>
+        <p>Design a system to monitor stock levels and automate reordering.</p>
+        <a href="project-details.html" class=""></a>
+      </div>
+      <div class="card">
+        <h3>Learning Management System</h3>
+        <p>Build an online platform for training courses and certifications.</p>
+        <a href="project-details.html" class=""></a>
+      </div>
+      <div class="card">
+        <h3> Cloud Migration</h3>
+        <p>Move legacy applications and data to a secure cloud environment.</p>
+        <a href="project-details.html" class=""></a>
+      </div>
+    </div>
+    <div class="card" style="margin-top:2rem;">
+      <h2>Add New Project</h2>
+      <form id="project-form">
+        <div class="full">
+          <label for="project-name">Project name</label>
+          <input id="project-name" type="text" placeholder="e.g., New E-commerce Platform" required />
+        </div>
+        <div class="full">
+          <label for="project-description">Description</label>
+          <textarea id="project-description" placeholder="Short summary of the projec"></textarea>
+        </div>
+        <div class="actions">
+          <button type="reset" class="btn">Clear</button>
+          <button type="submit" class="btn primary">Add Project</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

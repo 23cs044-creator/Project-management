@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Project Management Basics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <h2 class="logo">My Project Manager</h2>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="container">
+    <header>
+      <h1>Project management — basics</h1>
+      <div class="filters">
+        <select id="filter-status" class="btn">
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+        <select id="sort-by" class="btn">
+          <option value="created">Sort by: Created</option>
+          <option value="due">Sort by: Due date</option>
+          <option value="priority">Sort by: Priority</option>
+        </select>
+      </div>
+    </header>
+    <div class="card">
+      <form id="task-form">
+        <div class="full">
+          <label for="name">Task name</label>
+          <input id="name" type="text" placeholder="e.g.Design login page"required/>
+        </div>
+        <div class="full">
+          <label for="description">Description</label>
+          <textarea id="description" placeholder="Short summary of the task"></textarea>
+        </div>
+        <div>
+          <label for="due">Due date</label>
+          <input id="due" type="date"/>
+        </div>
+        <div>
+          <label for="priority">Priority</label>
+          <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <div class="actions">
+          <button type="reset" class="btn">Clear</button>
+          <button type="submit" class="btn primary">Add task</button>
+        </div>
+      </form>
+      <div class="list-header">
+        <div class="summary" id="summary">0tasks</div>
+        <div class="summary" id="today"></div>
+      </div>
+      <div id="task-list" class="task-list"></div>
+    </div>
+    <div class="empty" id="empty">No tasks yet.Add your first task above.</div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
